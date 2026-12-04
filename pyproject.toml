@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-execution"
+version = "0.1.0"
+description = "Small local task executor for research scripts"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["research-snapshot>=0.1.0,<0.2", "research-storage>=0.1.0,<0.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
